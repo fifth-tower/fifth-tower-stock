@@ -1,7 +1,6 @@
-# Tauri + Leptos
-
-This template should help get you started developing with Tauri and Leptos.
-
-## Recommended IDE Setup
-
-[VS Code](https://code.visualstudio.com/) + [Tauri](https://marketplace.visualstudio.com/items?itemName=tauri-apps.tauri-vscode) + [rust-analyzer](https://marketplace.visualstudio.com/items?itemName=rust-lang.rust-analyzer).
+    炒股辅助小工具，主要功能：股票管理，买卖价参考，仓位参考。
+	
+	技术架构：daisyUI+leptos+tauri
+	
+	 - daisyUI+leptos负责UI实现
+     - tauri提供http 交互api
